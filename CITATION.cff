@@ -6,12 +6,12 @@ date-released: 2026-12-14
 authors:
   - family-names: Sarnik
     given-names: Leandro Israel
-    orcid: "https://orcid.org/0000-0000-0000-0000"  # substitua pelo seu ORCID, se tiver
+    orcid: "https://orcid.org/0000-0000-0000-0000"  # Substitua pelo seu ORCID real, se tiver
 affiliation: "Autor independente"
 license: "TRNCL-1.0"
-url: "https://zenodo.org/records/XXXXXXX"  # substitua após o upload
-doi: "10.5281/zenodo.XXXXXXX"              # substitua após o upload
-repository-code: "https://github.com/SEU_USUARIO/tec-radiance"  # opcional
+doi: "10.5281/zenodo.25174770"
+url: "https://doi.org/10.5281/zenodo.25174770"
+repository-code: "https://github.com/leandrosarnik/Tec-radiance"
 keywords:
   - RAG
   - retrieval-augmented-generation
