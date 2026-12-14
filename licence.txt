@@ -1,0 +1,89 @@
+================================================================================
+TEC RADIANCE NON-COMMERCIAL LICENSE (TRNCL) v1.0
+Copyright (c) 2026 Leandro Israel Sarnik. All rights reserved.
+================================================================================
+
+DEFINIÇÕES
+----------
+"Software" refere-se ao código-fonte, binários, documentação, formato .TEC,
+algoritmos, bases de conhecimento e quaisquer arquivos distribuídos sob esta
+licença, doravante denominado "Tec Radiance".
+
+"Autor" refere-se a Leandro Israel Sarnik.
+
+"Uso Não-Comercial" refere-se ao uso para fins acadêmicos, educacionais,
+de pesquisa, pessoais ou hobby, sem qualquer intenção de obtenção de lucro
+direto ou indireto, cobrança de terceiros, ou integração em produtos/serviços
+comercializados.
+
+"Uso Comercial" refere-se a qualquer utilização do Software que envolva
+cobrança, venda, licenciamento, integração em produtos pagos, prestação de
+serviços remunerados, ou qualquer atividade com finalidade lucrativa.
+
+
+PERMISSÕES CONCEDIDAS (sem necessidade de autorização prévia)
+-------------------------------------------------------------
+1. Baixar, instalar e executar o Software para Uso Não-Comercial.
+2. Estudar, testar e auditar o código-fonte.
+3. Criar forks e modificações para Uso Não-Comercial.
+4. Distribuir cópias não-modificadas do Software gratuitamente, desde que:
+   (a) esta licença seja preservada integralmente;
+   (b) o Autor original seja claramente citado;
+   (c) nenhum valor seja cobrado pela distribuição.
+5. Citar o Software em publicações acadêmicas, artigos, teses, dissertações,
+   vídeos educacionais ou materiais de ensino, respeitando o formato de
+   citação definido no arquivo CITATION.cff.
+
+
+RESTRIÇÕES EXPRESSAS
+--------------------
+1. É PROIBIDO utilizar o Software, total ou parcialmente, para qualquer
+   finalidade comercial sem autorização prévia, por escrito, do Autor.
+2. É PROIBIDO vender, sublicenciar, alugar ou comercializar o Software ou
+   qualquer derivado dele.
+3. É PROIBIDO remover, alterar ou ocultar avisos de copyright ou esta licença.
+4. É PROIBIDO utilizar o nome do Autor ou do Software para endosso, promoção
+   ou publicidade de produtos comerciais sem consentimento expresso.
+5. É PROIBIDO integrar o Software (ou partes dele) em produtos, serviços ou
+   plataformas comerciais, mesmo que gratuitamente para o usuário final,
+   sem autorização prévia do Autor.
+
+
+CITAÇÃO OBRIGATÓRIA
+-------------------
+Todo uso público do Software (acadêmico, educacional ou não-comercial) deve
+incluir citação adequada ao Autor, conforme o formato disponível no arquivo
+CITATION.cff ou no repositório oficial do Zenodo.
+
+Exemplo mínimo de citação:
+
+  Sarnik, L. I. (2026). Tec Radiance v1.3.1 — Sistema Unificado RAG
+  Científico + Genética Primal + Compressão .TEC. Zenodo.
+  https://doi.org/10.5281/zenodo.XXXXXXX
+
+
+USO COMERCIAL — COMO OBTER AUTORIZAÇÃO
+--------------------------------------
+Para qualquer uso comercial, licenciamento duplo, white-label, integração em
+produtos pagos ou aquisição dos direitos do Software, entre em contato com
+o Autor para negociação de licença comercial personalizada.
+
+Contato para licenciamento comercial: [INSERIR SEU E-MAIL AQUI]
+
+
+AUSÊNCIA DE GARANTIAS
+---------------------
+O Software é fornecido "COMO ESTÁ", sem qualquer tipo de garantia, expressa
+ou impluída, incluindo mas não se limitando a garantias de comercialização,
+adequação a um propósito específico ou não-infringement. Em nenhuma hipótese
+o Autor será responsável por quaisquer danos diretos, indiretos, incidentais,
+especiais, exemplares ou consequenciais.
+
+
+RESERVA DE DIREITOS
+-------------------
+Todos os direitos não expressamente concedidos nesta licença são reservados
+exclusivamente ao Autor. A violação destes termos acarretará na revogação
+automática da licença e poderá ser objeto de medidas legais cabíveis.
+
+================================================================================

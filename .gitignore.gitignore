@@ -1,0 +1,190 @@
+# =============================================================================
+# .gitignore — Tec Radiance v1.3.1
+# Autor: Leandro Israel Sarnik
+# ----------------------------------------------------------------------------
+# Este arquivo impede que dados locais, bancos SQLite, livros compactados,
+# plugins aprendidos e chaves de segurança sejam enviados ao GitHub/Zenodo.
+# O código-fonte (tec_radiance.py) e a documentação DEVEM ser versionados.
+# =============================================================================
+
+# =============================================================================
+# 1. PYTHON — Bytecode, cache e ambientes virtuais
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+
+# Cache de ferramentas Python
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# =============================================================================
+# 2. BANCOS DE DADOS SQLite (gerados em tempo de execução)
+# ----------------------------------------------------------------------------
+# O Tec Radiance cria dois bancos SQLite locais que contêm dados do usuário:
+# - conhecimento.db (CEPs, referências acadêmicas, auditorias genéticas)
+# - tecelao_conhecimento.db (FTS5 full-text do RAG)
+# Estes NÃO devem ser versionados (são dados pessoais/locais).
+# =============================================================================
+conhecimento.db
+conhecimento.db-journal
+conhecimento.db-shm
+conhecimento.db-wal
+tecelao_conhecimento.db
+tecelao_conhecimento.db-journal
+tecelao_conhecimento.db-shm
+tecelao_conhecimento.db-wal
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# =============================================================================
+# 3. CACHE E ARQUIVOS JSON GERADOS DINAMICAMENTE
+# =============================================================================
+cache_conhecimento.json
+resultado_cunningham_v7_2.json
+backup_conhecimento.json
+*_backup_*.json
+
+# =============================================================================
+# 4. DIRETÓRIOS DE DADOS DO SISTEMA (criados pelo Tec Radiance)
+# ----------------------------------------------------------------------------
+# Estes diretórios contêm dados gerados pelo usuário durante o uso:
+# - compressor_primal/livros/  → livros .TEC v8.2 compactados
+# - idiomas/                   → pacotes JSON de idiomas + gramáticas aprendidas
+# - backups_radiante/          → cópias de segurança do editor manual
+# - registro_experimental/     → diário de bordo em Markdown
+# - plugins_ia/                → plugins aprendidos (pendentes/ativos/quarentena)
+# =============================================================================
+compressor_primal/
+livros/
+*.tec
+idiomas/*.json
+!idiomas/pt.json
+!idiomas/en.json
+backups_radiante/
+registro_experimental/
+plugins_ia/
+
+# =============================================================================
+# 5. ARQUIVOS TEMPORÁRIOS DA API REST
+# ----------------------------------------------------------------------------
+# Gerados durante chamadas HTTP aos endpoints /api/tec/compactar etc.
+# =============================================================================
+_temp_*.txt
+_temp_*.tec
+_temp_tec82_*.txt
+*.tmp
+*.temp
+
+# =============================================================================
+# 6. SEGURANÇA — Tokens, chaves e credenciais
+# ----------------------------------------------------------------------------
+# CRÍTICO: nunca versionar chaves de API, tokens Bearer ou senhas.
+# =============================================================================
+*.key
+*.pem
+*.p12
+*.pfx
+radiance_api_token.key
+.env
+.env.local
+.env.*
+*.secret
+secrets.json
+credentials.json
+
+# =============================================================================
+# 7. CONFIGURAÇÕES DE IDE E EDITORES
+# =============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# =============================================================================
+# 8. SISTEMA OPERACIONAL
+# =============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# =============================================================================
+# 9. DISTRIBUIÇÃO E PACOTES (se for gerar wheel/sdist futuramente)
+# =============================================================================
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+
+# =============================================================================
+# 10. LOGS E ARQUIVOS DE TESTE LOCAIS
+# =============================================================================
+*.log
+logs/
+test_output/
+*.out
+sandbox_manual.py
+
+# =============================================================================
+# 11. ARQUIVOS DE BACKUP GERAIS
+# =============================================================================
+*.bak
+*.backup
+*.old
+*.orig
+
+# =============================================================================
+# EXCEÇÕES — Arquivos que DEVEM ser versionados
+# ----------------------------------------------------------------------------
+# Estes arquivos são essenciais para o projeto e DEVEM ir para o GitHub/Zenodo:
+#
+# ✅ tec_radiance.py           → código-fonte principal
+# ✅ README.md                 → documentação principal
+# ✅ LICENSE                   → licença TRNCL v1.0
+# ✅ CITATION.cff              → metadados de citação acadêmica
+# ✅ CHANGELOG.md              → histórico de versões
+# ✅ INSTALL.md                → guia de instalação
+# ✅ USAGE.md                  → manual de uso
+# ✅ ARCHITECTURE.md           → arquitetura técnica
+# ✅ requirements.txt          → (vazio, mas documenta zero dependências)
+# ✅ docs/                     → documentação técnica (api_reference.md etc.)
+# ✅ .gitignore                → este arquivo
+#
+# NÃO versionar: bancos SQLite, livros .TEC, plugins aprendidos, tokens.
+# =============================================================================

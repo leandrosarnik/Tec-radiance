@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Se você usar o Tec Radiance em sua pesquisa ou projeto, por favor cite-o conforme abaixo."
+title: "Tec Radiance — Sistema Unificado RAG Científico + Genética Primal + Compressão .TEC"
+version: 1.3.1
+date-released: 2026-12-14
+authors:
+  - family-names: Sarnik
+    given-names: Leandro Israel
+    orcid: "https://orcid.org/0000-0000-0000-0000"  # substitua pelo seu ORCID, se tiver
+affiliation: "Autor independente"
+license: "TRNCL-1.0"
+url: "https://zenodo.org/records/XXXXXXX"  # substitua após o upload
+doi: "10.5281/zenodo.XXXXXXX"              # substitua após o upload
+repository-code: "https://github.com/SEU_USUARIO/tec-radiance"  # opcional
+keywords:
+  - RAG
+  - retrieval-augmented-generation
+  - compression
+  - prime-numbers
+  - factorization
+  - cryptography
+  - tetration
+  - carmichael
+  - euler
+  - python
+  - scientific-validation
+  - academic-consensus
+abstract: >
+  Sistema unificado em Python que integra RAG Científico com validação por
+  consenso acadêmico (CrossRef, arXiv, OpenAlex), Compressão Universal .TEC v9.0
+  com Torres de Potenciação Primal (tetração modular via Carmichael/Euler),
+  Motor Matemático de Primos v7.2.0 (Baillie-PSW, Lei 16, Roda Primorial 510.510),
+  Edição Genética Primal v8.4.0, Sistema CEP, Editor de Código com Auditoria AST,
+  Painel Web + API REST e Sistema de Governança com hipóteses colaborativas.

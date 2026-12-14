@@ -1,0 +1,14 @@
+# ==============================================================================
+# RADIANCE v1.0.0 — RAG Cientifico + Genetica Primal + Container .TEC
+# ==============================================================================
+# O nucleo unificado completo (SQLite/FTS5, APIs CrossRef/arXiv/OpenAlex,
+# OpenAI REST, Painel Web/API REST, Baillie-PSW, Roda 510.510, Block GCD,
+# Piramide Genetica Binaria, Bhaskara + Lei 16, Dupla Poda Piramidal,
+# Pollard-Brent, Auditoria RSA NIST/Genetica, Mineração Multi-Core,
+# Cadeias de Cunningham, Torres de Potenciacao Primal Carmichael/Euler,
+# Container .TEC v9.0 LZMA/ZLIB em blocos e .TEC v8.2 Cognitivo) utiliza
+# APENAS bibliotecas nativas da stdlib do Python 3.10+.
+#
+# A dependencia abaixo e necessaria SOMENTE se voce desejar compilar o
+# programa em um executavel Windows (.exe) via opcao [7] do gerenciar_radiance_v1.0.0.bat:
+pyinstaller>=6.0.0
