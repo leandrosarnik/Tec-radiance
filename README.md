@@ -165,7 +165,8 @@ Contribuições acadêmicas e técnicas são bem-vindas! Por favor:
 ## 📧 Contato
 
 **Autor:** Leandro Israel Sarnik
-**E-mail para licenciamento comercial:** [INSERIR E-MAIL]
+**E-mail para licenciamento comercial:** [leandro.sarnik@gmail.com]
+tel: +5541998819134
 **Repositório:** https://github.com/SEU_USUARIO/tec-radiance
 **DOI Zenodo:** https://doi.org/10.5281/zenodo.XXXXXXX
 
