@@ -7,7 +7,13 @@
 
 > **Autor:** Leandro Israel Sarnik · **Data:** Dezembro de 2026 · **Versão:** 1.3.1
 
-[![DOI](https://zenodo.org/badge/XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+# 🌟 Tec Radiance v1.3.1
+
+**Sistema Unificado Python: RAG Científico + Genética Primal + Compressão Universal .TEC + Governança AST**
+
+> **Autor:** Leandro Israel Sarnik · **Data:** Dezembro de 2026 · **Versão:** 1.3.1
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174770.svg)](https://doi.org/10.5281/zenodo.25174770)
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
 ![License](https://img.shields.io/badge/license-TRNCL--1.0-green)
 ![Dependencies](https://img.shields.io/badge/dependencies-0%20externas-brightgreen)
