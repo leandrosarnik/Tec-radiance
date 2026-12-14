@@ -121,8 +121,9 @@ tec-radiance/
 
 ## 🔬 Como Citar
 
-Se você usar o Tec Radiance em pesquisa, tesis ou projetos, por favor cite:
+Se você usar o Tec Radiance em pesquisa, teses ou projetos, por favor cite:
 
+**BibTeX:**
 ```bibtex
 @software{sarnik2026tecradiance,
   author    = {Sarnik, Leandro Israel},
@@ -131,8 +132,8 @@ Se você usar o Tec Radiance em pesquisa, tesis ou projetos, por favor cite:
   month     = dec,
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.XXXXXXX},
-  url       = {https://doi.org/10.5281/zenodo.XXXXXXX}
+  doi       = {10.5281/zenodo.25174770},
+  url       = {https://doi.org/10.5281/zenodo.25174770}
 }
 ```
 
@@ -174,7 +175,7 @@ Contribuições acadêmicas e técnicas são bem-vindas! Por favor:
 **E-mail para licenciamento comercial:** [leandro.sarnik@gmail.com]
 tel: +5541998819134
 **Repositório:** https://github.com/leandrosarnik/tec-radiance
-**DOI Zenodo:** https://doi.org/10.5281/zenodo.XXXXXXX
+**DOI Zenodo:** https://doi.org/10.5281/zenodo.25174770
 
 ---
 
